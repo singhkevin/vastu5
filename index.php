@@ -67,7 +67,7 @@ require __DIR__ . '/require/header.php';
 <!-- NEW BANNER SLIDER -->
 <section class="banner-slider">
   <div class="slides">
-    <div class="slide active" style="background-image:url('images/new/new_banner_2.jpg');">
+    <div class="slide active" style="background-image:url('images/new/new_banner_2.jpg?v=<?= @filemtime(__DIR__ . '/images/new/new_banner_2.jpg') ?: time() ?>');">
       <div class="container">
         <div class="slide-content">
           <h1 class="slide-text text-uppercase">Vastu That Works for Life & Business Growth</h1>
