@@ -16,6 +16,10 @@ $_SESSION['captcha_answer'] = $captchaNum1 + $captchaNum2;
     <title><?= htmlspecialchars($page_title) ?></title>
     <meta name="description" content="Book a practical vastu consultation for your home or business.">
     <meta name="robots" content="noindex, nofollow">
+    <?php $faviconVersion = @filemtime(__DIR__ . '/images/header/favicon.ico') ?: '1'; ?>
+    <link rel="icon" href="/favicon.ico?v=<?= $faviconVersion ?>" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/header/favicon.png?v=<?= $faviconVersion ?>">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/header/apple-touch-icon.png?v=<?= $faviconVersion ?>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">

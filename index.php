@@ -23,6 +23,7 @@ $page_json_ld = json_encode([
             '@type' => 'ProfessionalService',
             'name' => 'Vastu5',
             'url' => 'https://vastu5.com/',
+            'logo' => 'https://vastu5.com/images/header/logo.png',
             'telephone' => '+91-9316918385',
             'email' => 'swikar.sethi@vastu5.com',
             'areaServed' => 'IN',

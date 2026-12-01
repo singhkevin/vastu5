@@ -5604,9 +5604,13 @@ li.ast_search , li.ast_cart{
     display: block;
   }
 
-  /* Make logo bigger on mobile if needed */
+  /* Make logo fit cleanly within 100px mobile header */
+  .ast_logo {
+    padding: 6px 0px;
+  }
   .ast_logo img {
-    max-height: 85px; /* increase mobile logo size */
+    max-height: 84px;
+    display: block;
   }
 
   /* Ensure header is relative for absolute mobile menu */

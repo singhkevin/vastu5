@@ -10,6 +10,10 @@ if (parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) === '/success.php') {
 <meta charset="UTF-8">
 <title>Message Sent</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<?php $faviconVersion = @filemtime(__DIR__ . '/images/header/favicon.ico') ?: '1'; ?>
+<link rel="icon" href="/favicon.ico?v=<?= $faviconVersion ?>" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/header/favicon.png?v=<?= $faviconVersion ?>">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/header/apple-touch-icon.png?v=<?= $faviconVersion ?>">
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 

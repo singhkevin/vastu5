@@ -9,6 +9,7 @@ $docJsonLd = $page_json_ld ?? json_encode([
     '@type' => 'ProfessionalService',
     'name' => 'Vastu5',
     'url' => 'https://vastu5.com/',
+    'logo' => 'https://vastu5.com/images/header/logo.png',
     'telephone' => '+91-9316918385',
     'email' => 'swikar.sethi@vastu5.com',
     'address' => [
@@ -26,6 +27,8 @@ $isBlogPage = $requestPath === '/blog/' || $requestPath === '/blog' || $requestP
     || $requestPath === '/blog-mahavastu-for-business-and-wealth.php'
     || $requestPath === '/growth-blueprint-business-astro-vastu/' || $requestPath === '/growth-blueprint-business-astro-vastu'
     || $requestPath === '/blog-growth-blueprint-business-astro-vastu.php';
+$logoVersion = @filemtime(__DIR__ . '/../images/header/logo.png') ?: '1';
+$faviconVersion = @filemtime(__DIR__ . '/../images/header/favicon.ico') ?: '1';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -58,9 +61,12 @@ $isBlogPage = $requestPath === '/blog/' || $requestPath === '/blog' || $requestP
 <link rel="stylesheet" type="text/css" href="css/owl.carousel.css">
 <link rel="stylesheet" type="text/css" href="css/owl.theme.default.css">
 <link rel="stylesheet" type="text/css" href="css/magnific-popup.css">
-<link rel="stylesheet" type="text/css" href="css/style.css">
+<link rel="stylesheet" type="text/css" href="css/style.css?v=<?php echo @filemtime(__DIR__ . '/../css/style.css') ?: '1'; ?>">
 <!-- Favicon Link -->
-<link rel="shortcut icon" type="image/png" href="images/header/favicon.ico">
+<link rel="icon" href="/favicon.ico?v=<?php echo $faviconVersion; ?>" sizes="any">
+<link rel="shortcut icon" type="image/x-icon" href="images/header/favicon.ico?v=<?php echo $faviconVersion; ?>">
+<link rel="icon" type="image/png" sizes="192x192" href="images/header/favicon.png?v=<?php echo $faviconVersion; ?>">
+<link rel="apple-touch-icon" sizes="180x180" href="images/header/apple-touch-icon.png?v=<?php echo $faviconVersion; ?>">
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
@@ -175,7 +181,7 @@ src="https://www.facebook.com/tr?id=1725660742080649&amp;ev=PageView&amp;noscrip
     <div class="row">
       <div class="col-lg-3 col-md-3 col-sm-3 col-10 mobile-header">
         <div class="ast_logo">
-          <a href="/"><img src="images/header/logo.png" alt="Logo" title="Logo" loading="lazy"></a>
+          <a href="/"><img src="images/header/logo.png?v=<?php echo $logoVersion; ?>" alt="Wealth4UWith Vastu" title="Wealth4UWith Vastu"></a>
         </div>
       </div>
       <div class="col-lg-9 col-md-9 col-sm-9 col-2 d-flex justify-content-end">
@@ -246,7 +252,7 @@ src="https://www.facebook.com/tr?id=1725660742080649&amp;ev=PageView&amp;noscrip
 <!-- Site Loader -->
 
 <div id="siteLoader">
-   <img src="images/header/logo.png" alt="Loading..." class="loader-logo" loading="lazy">
+   <img src="images/header/logo.png?v=<?php echo $logoVersion; ?>" alt="Loading..." class="loader-logo">
 </div>
 <!-- POPUP FORM -->
 <div class="popup-overlay" id="popupForm" onclick="closePopup()" style="display:none;">
