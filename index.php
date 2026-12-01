@@ -102,7 +102,7 @@ require __DIR__ . '/require/header.php';
       <!-- Image Column -->
       <div class="col-lg-5 col-md-5 col-sm-12 col-12 position-relative">
         <div class="ast_about_info_img wow animate__animated animate__fadeInLeft" data-wow-delay="0.2s ">
-          <img src="images/content/about.jpeg" alt="Swikar Sethi, Vastu5 — vastu consultant and practitioner" loading="lazy">
+          <img src="images/content/about.jpeg?v=<?= @filemtime(__DIR__ . '/images/content/about.jpeg') ?: time() ?>" alt="Swikar Sethi, Vastu5 — vastu consultant and practitioner" loading="lazy">
         </div>
 
         <!-- Vastu Compass In Front of Image -->
